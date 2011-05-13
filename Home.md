@@ -1,1 +1,1 @@
-Welcome to the mantis wiki!
+[[Mantis logging facilities]]
