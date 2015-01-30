@@ -5,7 +5,7 @@
 * DAQ: NI-5122; using the NI_Scope driver
 
 
-## Install Required Software
+## Required Software
 
 * Visual Studio
   * Installed version Visual Studio Community 2013 Update 4
