@@ -25,6 +25,8 @@
 * Boost
   * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
   * e.g. use C:/Local/, not C:/Program Files (x86)/
+* GnuWin32
+  * This contains unistd.h
 
 
 ## Useful documentation
@@ -43,9 +45,8 @@ Protobuf Installation
 https://github.com/google/protobuf/tree/master/vsprojects
 https://code.google.com/p/protobuf/issues/detail?id=531
 
-## Configuration
+## Install Protobuf
 
-### Install Protobuf
 * Download the latest version of protobuf from Git
   * Do not download the release version - that’s from Feb. 2013, and will not work with Visual Basic 2013.
 * Apply the patch vs2013.patch
@@ -84,9 +85,10 @@ Note that protobuf only had configurations for 32-bits (win32), not for 64-bits.
   * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
   * e.g. use C:/Local/, not C:/Program Files (x86)/
 * DOXYGEN
+* GnuWin32
 
 
-### Install Mantis
+## Install Mantis
 
 The idea is to use cmake to generate the Visual Studio Project Files, then open the project files in VS, and compile Mantis in VS.
 
@@ -135,6 +137,12 @@ The idea is to use cmake to generate the Visual Studio Project Files, then open 
   * Again, select atomicboost on the left pane, right click, now click on Build
 * Select MantisCommon on the left pane, right click, click on Properties
   * Select "VC++ Directories"
-  * In the “Include Directories” field, add the path to the boost main folder (e.g.: C:\Local\boost_1_57_0)
+  * In the “Include Directories” field, add the path to the boost main folder, to the HDF5 include folder, to the pthread include folder, and to the gnuwin32 include folder, e.g.:
+    * C:\Local\boost_1_57_0
+    * C:/Local/HDF_Group/HDF5/1.8.14/include/
+    * C:\Local\pthreads-w32-2-9-1\include
+    * C:\Local\gnuwin32\include
 * Select MantisCommon on the left pane, right click, click on Build
   * **You will see the compilation errors here - now you just need to fix all that!**
+  * Compilation errors are related to the missing _netinet/in.h_ in Windows
+
