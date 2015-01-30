@@ -17,16 +17,24 @@
   * This will give you ssh, might be useful
   * If not installed, you need to make sure you have the following packages: OpenSSH, make, gcc, g++, nano/emacs/vim (or your favorite editor), patch
 * GitHub for Windows
+  * https://github-windows.s3.amazonaws.com/GitHubSetup.exe
 * CMake for Windows
+  * http://www.cmake.org/files/v3.1/cmake-3.1.1-win32-x86.exe
 * Protobuf
+  * https://code.google.com/p/protobuf/downloads/detail?name=protobuf-2.5.0.zip&can=2&q=
 * HDF5 for Windows
+  * http://www.hdfgroup.org/ftp/HDF5/current/bin/windows/extra/hdf5-1.8.14-win32-vs2013-shared.zip
   * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
   * e.g. use C:/Local/, not C:/Program Files (x86)/
 * Boost
+  * http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.zip/download
   * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
   * e.g. use C:/Local/, not C:/Program Files (x86)/
 * GnuWin32
+  * http://sourceforge.net/projects/getgnuwin32/files/getgnuwin32/0.6.30/GetGnuWin32-0.6.3.exe/download
   * This contains unistd.h
+* Doxygen
+  * ftp://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9.1-setup.exe
 
 
 ## Useful documentation
@@ -47,8 +55,8 @@ https://code.google.com/p/protobuf/issues/detail?id=531
 
 ## Install Protobuf
 
-* Download the latest version of protobuf from Git
-  * Do not download the release version - that’s from Feb. 2013, and will not work with Visual Basic 2013.
+* Download the latest release version of protobuf 2 from code.google.com
+  * Do not download the latest version from GitHub, nor v3
 * Apply the patch vs2013.patch
   * Alternatively, edit ./protobuf-2.5.0/src/google/protobuf/stubs/common.h, add the line
     * #include <algorithm>
