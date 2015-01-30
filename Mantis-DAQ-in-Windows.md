@@ -30,6 +30,10 @@
   * http://sourceforge.net/projects/boost/files/boost/1.57.0/boost_1_57_0.zip/download
   * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
   * e.g. use C:/Local/, not C:/Program Files (x86)/
+* rabbitmq-c
+  * https://github.com/alanxz/rabbitmq-c
+  * Cloned from github, created VS project with CMake, then built with VS
+  * Disabled SSL support because 
 * GnuWin32
   * http://sourceforge.net/projects/getgnuwin32/files/getgnuwin32/0.6.30/GetGnuWin32-0.6.3.exe/download
   * This contains unistd.h
