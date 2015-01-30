@@ -137,4 +137,4 @@ The idea is to use cmake to generate the Visual Studio Project Files, then open 
   * Select "VC++ Directories"
   * In the “Include Directories” field, add the path to the boost main folder (e.g.: C:\Local\boost_1_57_0)
 * Select MantisCommon on the left pane, right click, click on Build
-  * *You will see the compilation errors here - now you just need to fix all that!*
+  * **You will see the compilation errors here - now you just need to fix all that!**
