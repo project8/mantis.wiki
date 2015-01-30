@@ -33,7 +33,7 @@
 * rabbitmq-c
   * https://github.com/alanxz/rabbitmq-c
   * Cloned from github, created VS project with CMake, then built with VS
-  * Disabled SSL support because 
+  * Disabled SSL support because of linking errors (despite the SSL libraries definitely being included in the "Additional Dependencies" in the VS project configuration)
 * GnuWin32
   * http://sourceforge.net/projects/getgnuwin32/files/getgnuwin32/0.6.30/GetGnuWin32-0.6.3.exe/download
   * This contains unistd.h
