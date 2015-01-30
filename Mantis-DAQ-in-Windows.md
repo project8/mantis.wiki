@@ -22,6 +22,9 @@
 * HDF5 for Windows
   * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
   * e.g. use C:/Local/, not C:/Program Files (x86)/
+* Boost
+  * Install it in a location without spaces in the path - this will make it easier to configure it in Visual Studio later
+  * e.g. use C:/Local/, not C:/Program Files (x86)/
 
 
 ## Useful documentation
